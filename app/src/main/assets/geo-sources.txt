@@ -1,0 +1,16 @@
+径图 3.2 定位数据说明
+https://db-ip.com/db/download/ip-to-asn-lite
+
+IP Geolocation by DB-IP (https://db-ip.com)
+https://db-ip.com/db/download/ip-to-city-lite
+DB-IP City Lite 2026-12 CSV © DB-IP.com, CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+cities.geo 仅提取 IPv4 地址范围、城市、国家或地区代码和坐标，转换为二进制索引，坐标以单精度存储。
+
+https://github.com/Loyalsoldier/geoip
+https://ispip.clang.cn/all_cn.txt 和 all_cn_apnic.txt 提供主备大陆网段。旧库更新保留已有服务商表。2.7 配套包采用 ISPIP 主表和 2.6 的两个服务商表。
+旧版 networks.bin 由 release 分支 text 目录的 cn、cloudflare、google 三份列表提取 IPv4 网段、合并并转为二进制。数据索引按 CC BY-SA 4.0 共享。
+https://creativecommons.org/licenses/by-sa/4.0/
+上游项目另列 GPL-3.0。未嵌入上游程序代码。
+
+联网城市查询 https://ipwho.is/

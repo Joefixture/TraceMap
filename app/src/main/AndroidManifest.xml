@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+ <application android:enableOnBackInvokedCallback="true" android:name=".TraceAppState" android:icon="@drawable/route_icon" android:label="径图" android:allowBackup="false" android:usesCleartextTraffic="false" android:theme="@style/TraceTheme">
+  <provider android:name="androidx.core.content.FileProvider" android:authorities="cn.tracemap.exports" android:exported="false" android:grantUriPermissions="true"><meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/exports"/></provider>
+  <service android:name=".TraceService" android:exported="false" android:foregroundServiceType="specialUse">
+   <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started traceroute and live network latency measurement with an explicit stop action"/>
+  </service>
+  <activity android:name=".Main" android:launchMode="singleTop" android:configChanges="orientation|screenSize|keyboardHidden|uiMode" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+ </application>
+</manifest>
